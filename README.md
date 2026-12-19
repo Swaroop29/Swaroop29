@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:FF9900&height=200&section=header&text=Swaroop%20Patil&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20AI%20%C2%B7%20Distributed%20Systems&descAlignY=58&descSize=18" alt="banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Ex-Amazon+SDE+%7C+AWS+%7C+Bedrock+%7C+RAG;Building+agents+that+show+their+work;Zero-downtime+migrations%2C+real+on-call%2C+real+impact)](https://swaroop-patil.pages.dev/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF9900&center=true&vCenter=true&width=600&lines=Ex-Amazon+SDE)](https://swaroop-patil.pages.dev/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-swaroop--patil.pages.dev-FF9900?style=for-the-badge&labelColor=0A0A0A)](https://swaroop-patil.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-swaroop29-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0A0A0A)](https://linkedin.com/in/swaroop29)
